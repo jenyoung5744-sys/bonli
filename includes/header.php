@@ -15,11 +15,7 @@ $navItems = require __DIR__ . '/nav-data.php';
 <header class="site-header">
     <div class="header-inner">
         <a href="index.php" class="brand">
-            <span class="brand-badge" aria-hidden="true">✝</span>
-            <span class="brand-text">
-                <span class="brand-diocese">천주교대구대교구</span>
-                <span class="brand-name">본리성당</span>
-            </span>
+            <img src="assets/img/logo.png" alt="천주교대구대교구 본리성당" class="brand-logo" width="199" height="52">
         </a>
 
         <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="메뉴 열기">

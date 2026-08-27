@@ -49,8 +49,7 @@ img {
     display: block;
 }
 
-.hero-title,
-.brand-name {
+.hero-title {
     word-break: keep-all;
 }
 
@@ -82,34 +81,21 @@ img {
     flex-shrink: 0;
 }
 
-.brand-badge {
+.brand-logo {
+    height: 40px;
+    width: auto;
+}
+
+.footer-logo-chip {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    background: var(--color-navy);
-    color: var(--color-gold-light);
-    font-size: 18px;
-    flex-shrink: 0;
+    background: #fff;
+    border-radius: 10px;
+    padding: 8px 12px;
 }
 
-.brand-text {
-    display: flex;
-    flex-direction: column;
-    line-height: 1.2;
-}
-
-.brand-diocese {
-    font-size: 11px;
-    color: var(--color-muted);
-}
-
-.brand-name {
-    font-size: 18px;
-    font-weight: 700;
-    color: var(--color-navy);
+.footer-logo-chip .brand-logo {
+    height: 32px;
 }
 
 .menu-toggle {
@@ -431,14 +417,6 @@ img {
     align-items: center;
     gap: 24px;
     justify-content: space-between;
-}
-
-.footer-brand .brand-diocese {
-    color: rgba(255, 255, 255, 0.5);
-}
-
-.footer-brand .brand-name {
-    color: #fff;
 }
 
 .footer-info p {

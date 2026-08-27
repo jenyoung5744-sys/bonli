@@ -1,10 +1,8 @@
 <footer class="site-footer">
     <div class="footer-inner">
         <a href="index.php" class="footer-brand">
-            <span class="brand-badge" aria-hidden="true">✝</span>
-            <span class="brand-text">
-                <span class="brand-diocese">천주교대구대교구</span>
-                <span class="brand-name">본리성당</span>
+            <span class="footer-logo-chip">
+                <img src="assets/img/logo.png" alt="천주교대구대교구 본리성당" class="brand-logo" width="199" height="52">
             </span>
         </a>
 
