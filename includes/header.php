@@ -18,10 +18,6 @@ $navItems = require __DIR__ . '/nav-data.php';
             <img src="assets/img/logo.png" alt="천주교대구대교구 본리성당" class="brand-logo" width="199" height="52">
         </a>
 
-        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="메뉴 열기">
-            <span></span><span></span><span></span>
-        </button>
-
         <nav class="primary-nav" id="primary-nav">
             <ul class="nav-list">
                 <?php foreach ($navItems as $item): ?>
@@ -38,5 +34,14 @@ $navItems = require __DIR__ . '/nav-data.php';
                 <?php endforeach; ?>
             </ul>
         </nav>
+
+        <div class="header-right">
+            <a href="#" class="pill-btn pill-btn--yellow">
+                <span class="header-cta-text">오시는길</span>
+            </a>
+            <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="메뉴 열기">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
     </div>
 </header>

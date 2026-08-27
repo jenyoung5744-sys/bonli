@@ -74,10 +74,39 @@
             });
         });
 
+        var prevBtn = document.getElementById('hero-prev');
+        var nextBtn = document.getElementById('hero-next');
+
+        if (prevBtn) {
+            prevBtn.addEventListener('click', function () {
+                goToSlide(currentIndex - 1);
+                startAutoplay();
+            });
+        }
+
+        if (nextBtn) {
+            nextBtn.addEventListener('click', function () {
+                goToSlide(currentIndex + 1);
+                startAutoplay();
+            });
+        }
+
         var hero = document.querySelector('.hero');
         hero.addEventListener('mouseenter', stopAutoplay);
         hero.addEventListener('mouseleave', startAutoplay);
 
         startAutoplay();
+    }
+
+    // ---- Scroll-to-top floating button ----
+    var scrollTopBtn = document.getElementById('scroll-top-btn');
+    if (scrollTopBtn) {
+        window.addEventListener('scroll', function () {
+            scrollTopBtn.classList.toggle('is-visible', window.scrollY > 480);
+        });
+
+        scrollTopBtn.addEventListener('click', function () {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
     }
 })();

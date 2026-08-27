@@ -16,7 +16,10 @@ $newsItems = [
         <?php foreach ($newsItems as $item): ?>
         <li class="news-card">
             <a href="#">
-                <span class="news-thumb" style="background-image: linear-gradient(135deg, hsl(<?= (int)$item['hue'] ?> 45% 30%), hsl(<?= (int)$item['hue'] ?> 35% 55%));" aria-hidden="true"></span>
+                <span class="news-thumb-wrap">
+                    <span class="news-thumb" style="background-image: linear-gradient(135deg, hsl(<?= (int)$item['hue'] ?> 45% 30%), hsl(<?= (int)$item['hue'] ?> 35% 55%));" aria-hidden="true"></span>
+                    <span class="news-tag">소식</span>
+                </span>
                 <span class="news-body">
                     <span class="news-title"><?= htmlspecialchars($item['title']) ?></span>
                     <span class="news-date"><?= htmlspecialchars($item['date']) ?></span>

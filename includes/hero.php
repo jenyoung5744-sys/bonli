@@ -23,12 +23,17 @@ $heroSlides = [
         <?php foreach ($heroSlides as $i => $slide): ?>
         <div class="hero-slide<?= $i === 0 ? ' is-active' : '' ?>" style="background-image: <?= htmlspecialchars($slide['gradient']) ?>;">
             <div class="hero-content">
+                <span class="hero-rule" aria-hidden="true"></span>
                 <p class="hero-eyebrow"><?= htmlspecialchars($slide['eyebrow']) ?></p>
                 <h1 class="hero-title"><?= htmlspecialchars($slide['title']) ?></h1>
+                <a href="#" class="pill-btn pill-btn--black hero-cta">자세히 보기 &rarr;</a>
             </div>
         </div>
         <?php endforeach; ?>
     </div>
+
+    <button type="button" class="hero-arrow hero-arrow--prev" id="hero-prev" aria-label="이전 슬라이드">&larr;</button>
+    <button type="button" class="hero-arrow hero-arrow--next" id="hero-next" aria-label="다음 슬라이드">&rarr;</button>
 
     <div class="hero-dots" role="tablist" aria-label="배너 슬라이드 선택">
         <?php foreach ($heroSlides as $i => $slide): ?>
